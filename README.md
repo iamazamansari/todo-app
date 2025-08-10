@@ -1,50 +1,59 @@
-# Welcome to your Expo app 👋
+# React Native Todo App (Expo + NativeWind + Redux + Expo Router)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple and modern **Todo App** built with **React Native**, **Expo Router**, **NativeWind**, and **Redux Toolkit** for state management.  
+The app allows you to **add, edit, and delete tasks** with a clean and responsive UI.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Features
+- Add new todos
+- Edit existing todos
+- Delete todos
+- Beautiful UI with NativeWind (Tailwind CSS for React Native)
+- Organized routing using Expo Router
+- Global state management with Redux Toolkit
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## 🛠 Tech Stack
+- **React Native** (Expo)
+- **Expo Router**
+- **Redux Toolkit**
+- **NativeWind** (Tailwind CSS for styling)
+- **TypeScript**
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 📂 Project Structure
+ TodoApp
+┣ 📂 app
+┃ ┣ 📜 _layout.tsx # App layout for routing
+┃ ┣ 📜 index.tsx # Main Todo list screen
+┃ ┣ 📜 components # All reusable components (TodoItem, TodoInput, EditTodo, etc.)
+┣ 📂 redux # Redux store and slices
+┣ 📜 package.json
+┣ 📜 README.md
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🖥 Installation & Running Locally
 
-When you're ready, run:
-
+1. **Clone the repository**
 ```bash
-npm run reset-project
-```
+git clone https://github.com/iamazamansari/todo-app.git
+cd todo-app
+npm install
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Install dependencies
 
-## Learn more
+npm install
 
-To learn more about developing your project with Expo, look at the following resources:
+3. Start the app
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+npx expo start
 
-## Join the community
+4. Open in emulator or Expo Go app
 
-Join our community of developers creating universal apps.
+Scan the QR code from your terminal/browser in Expo Go (Android/iOS).
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
