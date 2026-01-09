@@ -3,7 +3,8 @@
 A simple and modern **Todo App** built with **React Native**, **Expo Router**, **NativeWind**, and **Redux Toolkit** for state management.  
 The app allows you to **add, edit, and delete tasks** with a clean and responsive UI.
 
----
+---------------------
+-------
 
 ## 🚀 Features
 - Add new todos
